@@ -1,0 +1,4 @@
+ReqID,Description,Priority,UATCase,Status
+DW-FR-01,"Reject and quarantine records missing mandatory CustomerID during ingestion",Critical,UAT-DW-01,Baseline Approved
+DW-FR-02,"Guarantee idempotent batch re-runs without duplicating fact rows",Critical,UAT-DW-02,Baseline Approved
+DW-FR-03,"Achieve 100% reconciliation match between staging totals and Power BI KPIs",High,UAT-DW-04,Baseline Approved
